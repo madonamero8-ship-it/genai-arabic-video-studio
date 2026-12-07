@@ -1,0 +1,80 @@
+{
+  "campaignTitle": "إعلان ورش الإنتاج الإعلامي والذكاء الاصطناعي التطبيقي — Learn AI Academy",
+  "brand": "Learn AI Academy",
+  "language": "ar",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "targetPlatforms": ["Instagram Reels", "YouTube Shorts", "TikTok", "LinkedIn"],
+  "visualStyle": "Cinematic modern MENA commercial studio, ultra-crisp 4K commercial lens, warm amber key light with deep navy tech rim lighting",
+  "brandColors": {
+    "primary": "#FF6B00",
+    "secondary": "#0B132B",
+    "accent": "#F8FAFC"
+  },
+  "audioDirection": {
+    "musicMood": "Upbeat modern Arabic-electronic corporate pulse",
+    "voiceStyle": "Confident Egyptian Modern Standard Arabic executive narrator"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "beat": "hook",
+      "durationSec": 5,
+      "visualPrompt": "Close-up of a creative marketer in a sleek Cairo studio staring at a glowing dual-monitor editing suite transforming raw product photos into a cinematic 3D commercial in real time",
+      "camera": "dolly-in",
+      "lighting": "Dramatic studio key light with warm orange rim glow",
+      "mood": "Intriguing, high-energy hook",
+      "onScreenTextAr": "إعلان احترافي في ١٠ دقائق؟",
+      "voiceoverAr": "هل تتخيل إنتاج إعلان تجاري سينمائي كامل في دقائق باستخدام الذكاء الاصطناعي؟",
+      "voiceoverEn": "Can you imagine producing a full cinematic commercial ad in minutes using AI?"
+    },
+    {
+      "id": "scene_02_problem",
+      "beat": "problem",
+      "durationSec": 6,
+      "visualPrompt": "Fast montage of cluttered timelines, stressed agency desk, ticking clock, and expensive camera rig invoices fading into clean holographic storyboard frames",
+      "camera": "handheld-dynamic",
+      "lighting": "Cool high-contrast office fluorescence transitioning to warm amber",
+      "mood": "Relatable urgency",
+      "onScreenTextAr": "بدون تكاليف تصوير ضخمة",
+      "voiceoverAr": "تكاليف التصوير والمونتاج التقليدي بتعطل حملاتك التسويقية وتستهلك ميزانيتك.",
+      "voiceoverEn": "Traditional shooting and editing costs slow down your campaigns and drain your budget."
+    },
+    {
+      "id": "scene_03_solution",
+      "beat": "solution",
+      "durationSec": 7,
+      "visualPrompt": "Sleek commercial shot of Google Veo, Kling AI, and automated Arabic subtitle timelines rendering a luxury espresso product reel with crisp typography",
+      "camera": "orbit-slow",
+      "lighting": "Clean commercial studio softbox with crisp specular reflections",
+      "mood": "Empowering, authoritative",
+      "onScreenTextAr": "Veo + Kling + أتمتة كاملة",
+      "voiceoverAr": "في ورش Learn AI Academy العملية هتتعلم بناء خط إنتاج كامل من الفكرة والسكريبت لحد الفيديو النهائي.",
+      "voiceoverEn": "In Learn AI Academy hands-on workshops, you build a complete production pipeline from brief to final video."
+    },
+    {
+      "id": "scene_04_proof",
+      "beat": "social-proof",
+      "durationSec": 6,
+      "visualPrompt": "Eng. Ibrahim Elghazaly leading a live interactive online session showing real enterprise workflows and Arabic GenAI video campaigns on a large display",
+      "camera": "tracking-right",
+      "lighting": "Warm executive keynote lighting with shallow depth of field",
+      "mood": "Trustworthy, results-driven",
+      "onScreenTextAr": "تطبيق عملي مع م. إبراهيم الغزالي",
+      "voiceoverAr": "تدريب أونلاين مباشر بخبرة تنفيذ حقيقية مع م. إبراهيم الغزالي لمشاريع الشركات وصناع المحتوى.",
+      "voiceoverEn": "Live online practical training backed by real enterprise delivery with Eng. Ibrahim Elghazaly."
+    },
+    {
+      "id": "scene_05_cta",
+      "beat": "cta",
+      "durationSec": 6,
+      "visualPrompt": "Minimalist high-contrast end card featuring glowing brand emblem, clean Arabic call-to-action typography, and subtle particle light sweep",
+      "camera": "push-in",
+      "lighting": "Premium studio spotlight on deep navy backdrop",
+      "mood": "Clear, decisive call to action",
+      "onScreenTextAr": "سجل الآن — tantajobs.com/workshops",
+      "voiceoverAr": "احجز مكانك الآن عبر tantajobs.com أو تواصل واتساب على +20 109 803 0332.",
+      "voiceoverEn": "Reserve your seat today at tantajobs.com or message WhatsApp +20 109 803 0332."
+    }
+  ]
+}

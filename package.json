@@ -1,0 +1,42 @@
+{
+  "name": "genai-arabic-video-studio",
+  "version": "1.0.0",
+  "description": "Production GenAI Commercial Ad & Short-Form Arabic Video Automation Toolkit — Storyboard Schema (Veo/Kling/Runway), RTL Arabic SRT/ASS Subtitles & FFmpeg Multi-Aspect Exporter",
+  "type": "module",
+  "main": "./src/storyboard.mjs",
+  "exports": {
+    "./storyboard": "./src/storyboard.mjs",
+    "./subtitles": "./src/subtitles.mjs",
+    "./ffmpeg": "./src/ffmpegBuilder.mjs"
+  },
+  "bin": {
+    "arabic-video-studio": "./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/studio.test.mjs",
+    "demo:storyboard": "node src/cli.mjs storyboard --input examples/learn_ai_ad_brief.json --format md",
+    "demo:subtitles": "node src/cli.mjs subtitles --input examples/learn_ai_ad_brief.json --format both --aspect 9:16",
+    "demo:ffmpeg": "node src/cli.mjs ffmpeg-cmd --input raw_ad.mp4 --aspect all --mode pillarbox --subtitles captions.ass --voiceover voiceover.wav --music soundtrack.mp3"
+  },
+  "keywords": [
+    "genai-video",
+    "ffmpeg",
+    "arabic-subtitles",
+    "google-veo",
+    "kling-ai",
+    "runway",
+    "content-automation",
+    "shorts",
+    "learn-ai-academy"
+  ],
+  "author": "Eng. Ibrahim Elghazaly — AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy <https://tantajobs.com>",
+  "license": "MIT",
+  "homepage": "https://tantajobs.com/learn/ai-media-production",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madonamero8-ship-it/genai-arabic-video-studio.git"
+  }
+}
