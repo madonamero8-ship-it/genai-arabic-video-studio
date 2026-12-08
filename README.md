@@ -135,9 +135,24 @@ genai-arabic-video-studio/
 │   └── learn_ai_ad_brief.json # Realistic 30s Arabic commercial brief for Learn AI Academy
 ├── tests/
 │   └── studio.test.mjs       # Automated node:test suite (unit + CLI end-to-end)
+├── SKILL.md                  # Standard AI Agent Skill spec (Claude Code / Cursor / Codex / Agensi.io)
 ├── Dockerfile                # Node + FFmpeg + Arabic fontconfig container
 └── package.json
 ```
+
+---
+
+## 🤖 Use as an AI Agent Skill (`SKILL.md`)
+
+This repository ships with a standard [`SKILL.md`](SKILL.md) definition compatible with **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, and **Agensi.io**.
+
+```bash
+# Install into your local skills directory
+git clone https://github.com/madonamero8-ship-it/genai-arabic-video-studio.git \
+  ~/.claude/skills/genai-arabic-video-studio
+```
+
+Agents reading [`SKILL.md`](SKILL.md) can compile Arabic commercial briefs into Veo/Kling/Runway prompt packs, export bidi-safe RTL SRT/ASS subtitles, and generate deterministic 9:16 / 1:1 / 16:9 FFmpeg mastering commands.
 
 ---
 
@@ -145,11 +160,13 @@ genai-arabic-video-studio/
 
 Want to master **AI commercial filmmaking, Google Veo, Kling AI, Runway, Arabic voice cloning, and automated marketing video pipelines** hands-on?
 
-**Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
+**Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
 **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
 
-- 🎥 **AI Media Production Track**: https://tantajobs.com/learn/ai-media-production
 - 🌐 **Official Website**: https://tantajobs.com
+- 🧩 **Projects Portfolio**: https://tantajobs.com/projects
+- 📺 **YouTube (Learn AI Academy Arabic)**: https://www.youtube.com/@LearnAIAcademyAr
+- 🎥 **AI Media Production Track**: https://tantajobs.com/learn/ai-media-production
 - 🎓 **Live Online Workshops**: https://tantajobs.com/workshops
 - 🏢 **Done-For-You Enterprise AI Solutions**: https://tantajobs.com/services
 - 💬 **International WhatsApp**: [+20 109 803 0332](https://wa.me/201098030332)
